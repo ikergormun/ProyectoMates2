@@ -2,15 +2,28 @@ using UnityEngine;
 
 public class Criaturas : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public string nombre;
+    public string descripcion;
 
-    // Update is called once per frame
-    void Update()
+    public int ataque;
+    public int velocidad;
+    public int defensa;
+
+    public int precio;
+
+    public Criaturas(
+        string nombre,
+        string descripcion,
+        int ataque,
+        int velocidad,
+        int defensa,
+        int precio)
     {
-        
+        this.nombre = nombre;
+        this.descripcion = descripcion;
+        this.ataque = ataque;
+        this.velocidad = velocidad;
+        this.defensa = defensa;
+        this.precio = precio;
     }
 }
